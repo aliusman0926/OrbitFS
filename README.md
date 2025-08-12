@@ -11,7 +11,7 @@ This project is a C++ implementation of a system that emulates key functionaliti
 * **Ring DHT:** The system's network topology is a circular singly linked list where each node represents a machine.
 * **Machine Management:** Supports the addition and deletion of machines, with automatic redistribution of files and updates to routing tables.
 * **File Hashing:** Files are hashed using the SHA-1 algorithm. The system extracts the last N bits of the 160-bit SHA-1 hash to handle compiler limitations and then performs a modulo operation to determine the final hash value.
-* **Efficient Searching:** A routing table, implemented as a doubly linked list, is used to search for files with a time complexity of O(log(n))[cite: 15, 55]. The routing table pointers are determined by the formula $FT_p[i] = succ(p + 2^{i-1})$.
+* **Efficient Searching:** A routing table, implemented as a doubly linked list, is used to search for files with a time complexity of O(log(n)). The routing table pointers are determined by the formula $FT_p[i] = succ(p + 2^{i-1})$.
 * **Data Storage:** Each machine contains a B-tree that stores the location (path) of files and their corresponding hash values. The B-tree is organized based on these hashes.
 * **File Operations:** The system provides functionality to add and delete files. When a file is added, it is first hashed, then the routing table is used to find the correct machine to store it. A copy of the file is then created in the machine's folder, and its path and hash are stored in the B-tree. File deletion follows a similar search process.
 * **Helper Structures:** A queue, implemented using a doubly linked list, is used as a helper structure for machine addition and deletion to facilitate file redistribution.
