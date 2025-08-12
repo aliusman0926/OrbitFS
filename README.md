@@ -27,11 +27,10 @@ This project is a C++ implementation of a system that emulates key functionaliti
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/](https://github.com/)[Your-Username]/[Your-Repo-Name].git
+    git clone [https://github.com/aliusman0926/OrbitFS.git](https://github.com/aliusman0926/OrbitFS.git)
     ```
 2.  Compile the C++ code.
 3.  Run the executable.
-
 Upon starting, the program will guide you through the initial setup, including:
 * Specifying the number of bits for the Identifier Space.
 * Setting the order of the B-trees.
