@@ -1,0 +1,32 @@
+﻿  Source.cpp
+C:\Users\alius\OneDrive\Desktop\Data Project\BTree.h(226,40): warning C4129: 'k': unrecognized character escape sequence
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(44,10): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(47,24): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(112,17): warning C4244: '=': conversion from 'double' to 'unsigned __int64', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(138,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(320,30): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(321,52): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(321,36): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(356,57): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(356,45): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(386,54): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(386,42): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(415,43): warning C4244: 'argument': conversion from 'double' to 'unsigned __int64', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(424,42): warning C4244: 'argument': conversion from 'double' to 'unsigned __int64', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(510,22): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(546,22): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(562,24): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(571,24): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(590,24): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(649,24): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(660,24): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(673,24): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(684,23): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(741,26): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(757,26): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(774,26): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Ring.h(790,25): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Source.cpp(80,32): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Source.cpp(96,35): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+C:\Users\alius\OneDrive\Desktop\Data Project\Source.cpp(146,24): warning C4244: 'argument': conversion from 'unsigned __int64' to 'int', possible loss of data
+  Data Project.vcxproj -> C:\Users\alius\OneDrive\Desktop\Data Project\x64\Debug\Data Project.exe
